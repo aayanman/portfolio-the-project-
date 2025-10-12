@@ -1,0 +1,203 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Color Palette (kept for future use if needed) */
+:root {
+    --primary: #0097A7;       /* Deep Cyan */
+    --secondary: #004D40;     /* Dark Cyan */
+    --accent: #B2EBF2;        /* Light Cyan */
+    --background: #E0F7FA;    /* Very Light Cyan */
+    --text: #000;
+    --white: #fff;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    background-color: #006666; /* custom color */
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem 0;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-divider {
+    border: none;
+    border-top: 2px solid var(--accent);
+    width: 80%;
+    margin: 0.8rem auto 1rem auto;
+    opacity: 0.8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Background image only between header and footer */
+.main-bg {
+    background: url("images/OAWRYQ0.jpg") no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 2rem 0;
+}
+
+/* Section Layout */
+.section {
+    width: 90%;
+    margin: 1rem auto;
+    padding: 3rem;
+    background: #e6ffff; /* custom light cyan background */
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 0;
+}
+
+/* Section Headings */
+.section h2 {
+    font-size: 2.5rem;
+    color: #008080; /* custom heading color */
+    letter-spacing: 2px;
+    text-align: left;
+    margin-bottom: 1.5rem;
+    font-weight: 900;
+}
+
+/* Section Text */
+.section p,
+.section ul {
+    font-size: 1.2rem;
+    margin-bottom: 0.6rem; /* tighter spacing */
+}
+
+.content-block {
+    margin-bottom: 1.2rem;
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+/* Resume Button */
+.resume-button {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.resume-button a {
+    background-color: var(--accent);
+    color: var(--secondary);
+    padding: 10px 20px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.resume-button a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Projects Section */
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card {
+    background-color: var(--accent);
+    width: 300px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--secondary);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Section */
+#contact ul {
+    list-style: none;
+    text-align: left;
+}
+
+#contact a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background: #006666; /* same as header */
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    border-radius: 0;
+    position: relative;
+    box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Back to Top Arrow */
+.back-to-top {
+    position: absolute;
+    right: 25px;
+    bottom: 15px;
+    background: var(--accent);
+    color: var(--secondary);
+    font-size: 1.4rem;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 50%;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
